@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "711179970125",
+    "firebase_url": "https://plant-ec218-default-rtdb.firebaseio.com",
+    "project_id": "plant-ec218",
+    "storage_bucket": "plant-ec218.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711179970125:android:b61d05fee478dde0ca9e04",
+        "android_client_info": {
+          "package_name": "com.crr.result_analysis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYre1wyhuVagDJ3zcI-rv-5q90Xpwwq8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
