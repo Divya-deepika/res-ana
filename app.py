@@ -69,6 +69,11 @@ def index():
         logger.error(f"Error rendering index: {e}")
         return jsonify({"error": "Failed to load index"}), 500
 
+@app.route('/health')
+def health_check():
+    """Health check endpoint for deployment platforms"""
+    return jsonify({"status": "healthy", "timestamp": datetime.now().isoformat()}), 200
+
 @app.route('/dashboard')
 def dashboard():
     try:
