@@ -1,6 +1,9 @@
 Flask
+Flask-CORS
 python-dotenv
 firebase-admin
+python-magic
 python-magic-bin ; platform_system == "Windows"
 PyMuPDF
 pdfplumber
+gunicorn

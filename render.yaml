@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: result-analysis-app
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: WEB_CONCURRENCY
+        value: 1
+    autoDeploy: true
